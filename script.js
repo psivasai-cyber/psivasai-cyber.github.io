@@ -37,3 +37,42 @@ document.addEventListener("keydown", event => {
     menuButton.textContent = "☰";
   }
 });
+
+
+// Subtle cyber pointer tracking (desktop mouse only).
+// Uses delegated events and CSS variables; no libraries or animation loop.
+const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+if (finePointer.matches) {
+  let lastMove = 0;
+
+  document.addEventListener("pointermove", event => {
+    const now = performance.now();
+    if (now - lastMove < 24) return;
+    lastMove = now;
+
+    document.documentElement.style.setProperty("--pointer-x", event.clientX + "px");
+    document.documentElement.style.setProperty("--pointer-y", event.clientY + "px");
+    document.documentElement.style.setProperty("--pointer-active", "1");
+
+    const card = event.target.closest(
+      ".expertise-card, .project-card, .research-card, .credential"
+    );
+    if (card) {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--spot-x", (event.clientX - rect.left) + "px");
+      card.style.setProperty("--spot-y", (event.clientY - rect.top) + "px");
+    }
+
+    const visual = event.target.closest(".hero-visual");
+    if (visual) {
+      const rect = visual.getBoundingClientRect();
+      visual.style.setProperty("--scan-x", (event.clientX - rect.left) + "px");
+      visual.style.setProperty("--scan-y", (event.clientY - rect.top) + "px");
+    }
+  }, { passive: true });
+
+  document.addEventListener("pointerleave", () => {
+    document.documentElement.style.setProperty("--pointer-active", "0");
+  });
+}
