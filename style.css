@@ -1168,7 +1168,6 @@ a:focus-visible, button:focus-visible {
   #cyber-cursor.is-over {
     width: 56px;
     height: 56px;
-    margin: -7px;
   }
 
   #cyber-cursor.is-over::before {
@@ -1176,7 +1175,7 @@ a:focus-visible, button:focus-visible {
     box-shadow: 0 0 22px rgba(85, 230, 208, .45), inset 0 0 14px rgba(85, 230, 208, .13);
   }
 
-  #cyber-cursor.is-clicking { transform: scale(.82); }
+  #cyber-cursor.is-clicking { scale: .82; }
 
   .expertise-card,
   .project-card,
@@ -1196,13 +1195,18 @@ a:focus-visible, button:focus-visible {
     content: "";
     position: absolute;
     inset: 0;
-    z-index: -1;
+    z-index: 0;
     pointer-events: none;
     opacity: 0;
     border-radius: inherit;
     background: radial-gradient(320px circle at var(--spot-x) var(--spot-y),
       rgba(85, 230, 208, .19), transparent 68%);
     transition: opacity .2s ease;
+  }
+
+  .expertise-card > *, .project-card > *, .research-card > *, .credential > * {
+    position: relative;
+    z-index: 1;
   }
 
   .expertise-card.is-mouse-over::before,
