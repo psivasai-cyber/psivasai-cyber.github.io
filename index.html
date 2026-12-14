@@ -1,455 +1,148 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d14">
-  <meta name="description" content="Palla Siva Sai | Cybersecurity, Security Research, AI and Software Development Portfolio">
-  <meta name="keywords" content="Cybersecurity, Security Research, Python, Machine Learning, DDoS Detection, Software Developer">
+  <meta name="description" content="Palla Siva Sai's cybersecurity portfolio: security research, DDoS detection, security monitoring and secure application design.">
   <meta name="author" content="Palla Siva Sai">
   <title>Palla Siva Sai | Cybersecurity Portfolio</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-<div class="ambient ambient-one"></div>
-<div class="ambient ambient-two"></div>
-
 <header class="site-header">
-  <a class="brand" href="#home">
-    <span class="brand-mark">PS</span>
-    <span>PALLA SIVA SAI</span>
-  </a>
-
+  <a class="brand" href="#home"><span class="brand-mark">PS</span><span>PALLA SIVA SAI</span></a>
   <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-
-  <nav class="nav-links" id="navLinks">
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
     <a href="#about">About</a>
-    <a href="#expertise">Expertise</a>
+    <a href="#expertise">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#research">Research</a>
     <a href="#credentials">Credentials</a>
   </nav>
-
-  <a class="header-cta" href="#contact">Let's connect ↗</a>
+  <a class="header-cta" href="#contact">Contact ↗</a>
 </header>
 
 <main id="home">
-
-  <!-- HERO -->
   <section class="hero shell">
     <div class="hero-copy">
-      <div class="availability">
-        <span class="status-dot"></span>
-        CYBERSECURITY · SOFTWARE · RESEARCH
-      </div>
-
+      <div class="availability"><span class="status-dot"></span> CYBERSECURITY · SECURITY RESEARCH</div>
       <p class="hero-kicker">HELLO, WORLD. I'M</p>
-
       <h1>Palla Siva<br><span class="accent">Sai.</span></h1>
-
-      <h2 class="hero-role">
-        Cybersecurity Enthusiast
-        <span class="slash">/</span>
-        Software Developer
-      </h2>
-
-      <p class="hero-intro">
-        I build practical technology, explore security challenges,
-        and turn ideas into working systems. My interests span
-        cybersecurity, machine learning, secure application design,
-        and open-source engineering.
-      </p>
-
+      <h2 class="hero-role">Cybersecurity Enthusiast <span class="slash">/</span> Security Researcher</h2>
+      <p class="hero-intro">I explore security challenges, study how systems can fail, and build practical solutions. My focus includes network attack detection, security monitoring, secure transaction workflows and responsible security research.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">Explore my work ↘</a>
+        <a class="btn btn-primary" href="#projects">Explore security projects ↘</a>
         <a class="btn btn-ghost" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
-
-      <div class="hero-meta">
-        <span>INDIA</span><i></i>
-        <span>MCA · KL UNIVERSITY</span><i></i>
-        <span>OPEN TO OPPORTUNITIES</span>
-      </div>
+      <div class="hero-meta"><span>INDIA</span><i></i><span>MCA · KL UNIVERSITY</span><i></i><span>CYBERSECURITY FOCUSED</span></div>
     </div>
-
-    <div class="hero-visual">
-      <div class="orbit orbit-a"></div>
-      <div class="orbit orbit-b"></div>
-
+    <div class="hero-visual" aria-label="Cybersecurity shield illustration">
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
       <div class="core-shield">
-        <svg viewBox="0 0 120 140" aria-label="Security shield">
-          <path d="M60 7 105 24v38c0 32-19 55-45 69C34 117 15 94 15 62V24L60 7Z"
-            fill="none" stroke="currentColor" stroke-width="3"/>
-          <path d="m39 68 14 14 29-32"
-            fill="none" stroke="currentColor" stroke-width="4"
-            stroke-linecap="round" stroke-linejoin="round"/>
+        <svg viewBox="0 0 120 140" role="img" aria-label="Security shield">
+          <path d="M60 7 105 24v38c0 32-19 55-45 69C34 117 15 94 15 62V24L60 7Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="m39 68 14 14 29-32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
-
       <div class="terminal-card">
-        <div class="terminal-bar">
-          <span></span><span></span><span></span>
-          <b>security-session.log</b>
-        </div>
-
+        <div class="terminal-bar"><span></span><span></span><span></span><b>security-session.log</b></div>
         <div class="terminal-content">
-          <p><i>$</i> whoami</p>
-          <strong>palla_siva_sai</strong>
-
-          <p><i>$</i> focus --areas</p>
-          <strong class="terminal-green">cybersecurity, ai-ml, software</strong>
-
-          <p><i>$</i> status --learning</p>
-          <strong>Always building. Always learning.</strong>
-
-          <p class="terminal-cursor"><i>$</i> <span></span></p>
+          <p><i>$</i> whoami</p><strong>palla_siva_sai</strong>
+          <p><i>$</i> focus --areas</p><strong class="terminal-green">detection, monitoring, research</strong>
+          <p><i>$</i> status</p><strong>Always learning. Always testing.</strong>
         </div>
       </div>
-
-      <div class="float-tag tag-top">[ SYSTEMS THINKING ]</div>
-      <div class="float-tag tag-bottom">[ BUILD · TEST · IMPROVE ]</div>
+      <div class="float-tag tag-top">[ DEFEND · DETECT ]</div>
+      <div class="float-tag tag-bottom">[ ANALYZE · IMPROVE ]</div>
     </div>
   </section>
 
-  <!-- HIGHLIGHTS -->
-  <section class="trust-strip shell">
-    <div><strong>200+</strong><span>Accepted open-source PRs*</span></div>
-    <div><strong>99.82%</strong><span>Reported SAI model accuracy*</span></div>
-    <div><strong>9.45</strong><span>MCA CGPA</span></div>
-    <div><strong>GSSOC'24</strong><span>Contributor · Rank 80</span></div>
-    <p class="micro-note">*Profile-reported achievements. Refer to project and contribution records for supporting evidence.</p>
+  <section class="trust-strip shell" aria-label="Portfolio highlights">
+    <div><strong>99.82%</strong><span>Reported DDoS model accuracy*</span></div>
+    <div><strong>Security</strong><span>Monitoring & detection focus</span></div>
+    <div><strong>MCA</strong><span>KL University · CGPA 9.45</span></div>
+    <p class="micro-note">*Accuracy is a reported project result; see the project repository for methodology and supporting evidence.</p>
   </section>
 
-  <!-- ABOUT -->
   <section class="section shell" id="about">
-    <div class="section-heading">
-      <span class="eyebrow">01 / ABOUT</span>
-      <h2>Curiosity with a <span class="accent">security mindset.</span></h2>
-    </div>
-
+    <div class="section-heading"><span class="eyebrow">01 / ABOUT</span><h2>Curiosity with a <span class="accent">security mindset.</span></h2></div>
     <div class="about-grid">
       <div class="about-lead">
-        <p>
-          I'm an MCA graduate from KL University with a strong interest
-          in cybersecurity and software engineering. I enjoy understanding
-          how systems work, identifying weaknesses, and designing
-          thoughtful solutions.
-        </p>
-
-        <p>
-          My work combines hands-on development with research-driven
-          exploration — from machine-learning-based DDoS detection to
-          secure banking transaction workflows and accessibility-focused
-          applications.
-        </p>
+        <p>I'm an MCA graduate from KL University with a strong interest in cybersecurity and security research. I enjoy understanding how networks and applications work, identifying potential weaknesses, and designing practical ways to improve security.</p>
+        <p>My project work includes machine-learning-based DDoS detection experiments and secure digital-banking transaction workflows, alongside learning in security monitoring and automation.</p>
       </div>
-
       <div class="about-facts">
-        <div>
-          <span>EDUCATION</span>
-          <strong>Master of Computer Applications</strong>
-          <small>KL University · CGPA 9.45</small>
-        </div>
-        <div>
-          <span>INTERESTS</span>
-          <strong>Cybersecurity · AI/ML · Backend Systems</strong>
-          <small>Practical projects and continuous learning</small>
-        </div>
-        <div>
-          <span>COMMUNITY</span>
-          <strong>Open-source contributor</strong>
-          <small>GirlScript Summer of Code 2024</small>
-        </div>
+        <div><span>EDUCATION</span><strong>Master of Computer Applications</strong><small>KL University · CGPA 9.45</small></div>
+        <div><span>FOCUS</span><strong>Detection · Monitoring · Secure Design</strong><small>Hands-on projects and continuous learning</small></div>
+        <div><span>APPROACH</span><strong>Responsible security research</strong><small>Learning and testing in authorized environments</small></div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
   <section class="section shell" id="expertise">
-    <div class="section-heading">
-      <span class="eyebrow">02 / EXPERTISE</span>
-      <h2>Tools, concepts & <span class="accent">areas of focus.</span></h2>
-      <p class="section-sub">
-        A practical toolkit developed through projects, learning,
-        internships and independent exploration.
-      </p>
-    </div>
-
+    <div class="section-heading"><span class="eyebrow">02 / SECURITY SKILLS</span><h2>Areas of <span class="accent">focus.</span></h2><p class="section-sub">Cybersecurity-related tools and concepts explored through coursework, projects and independent learning.</p></div>
     <div class="expertise-grid">
-      <article class="expertise-card">
-        <div class="card-icon">01</div>
-        <h3>Security & Monitoring</h3>
-        <p>Security monitoring concepts, event analysis, governance and security operations workflows.</p>
-        <div class="chips">
-          <span>Splunk SOAR</span>
-          <span>Security Monitoring</span>
-          <span>Governance</span>
-          <span>Ethical Hacking</span>
-        </div>
-      </article>
-
-      <article class="expertise-card">
-        <div class="card-icon">02</div>
-        <h3>Programming & Backend</h3>
-        <p>Web applications, APIs, backend logic and database-backed systems.</p>
-        <div class="chips">
-          <span>Python</span><span>Java</span>
-          <span>JavaScript</span><span>Node.js</span>
-          <span>PHP</span><span>SQL</span>
-          <span>Go</span><span>C++</span>
-        </div>
-      </article>
-
-      <article class="expertise-card">
-        <div class="card-icon">03</div>
-        <h3>AI & Machine Learning</h3>
-        <p>Classification models, data processing and applied machine learning experiments.</p>
-        <div class="chips">
-          <span>Scikit-learn</span>
-          <span>Pandas</span>
-          <span>TensorFlow</span>
-          <span>NumPy</span>
-          <span>Keras</span>
-        </div>
-      </article>
-
-      <article class="expertise-card">
-        <div class="card-icon">04</div>
-        <h3>Cloud & Developer Tools</h3>
-        <p>Cloud fundamentals, API testing, version control and automation workflows.</p>
-        <div class="chips">
-          <span>OCI</span><span>GCP</span>
-          <span>Postman</span><span>GitHub</span>
-          <span>GitHub Actions</span>
-        </div>
-      </article>
+      <article class="expertise-card"><div class="card-icon">01</div><h3>Security Monitoring & Operations</h3><p>Security event monitoring concepts, alert analysis, automation and security operations workflows.</p><div class="chips"><span>Splunk SOAR</span><span>Security Monitoring</span><span>Event Analysis</span><span>Governance</span></div></article>
+      <article class="expertise-card"><div class="card-icon">02</div><h3>Network Security & Detection</h3><p>Network attack detection experiments, traffic classification and evaluation of detection models.</p><div class="chips"><span>DDoS Detection</span><span>Network Security</span><span>Python</span><span>Scikit-learn</span></div></article>
+      <article class="expertise-card"><div class="card-icon">03</div><h3>Application & API Security</h3><p>Secure application design concepts, API testing, transaction validation and database controls.</p><div class="chips"><span>API Testing</span><span>Postman</span><span>SQL</span><span>MySQL</span></div></article>
+      <article class="expertise-card"><div class="card-icon">04</div><h3>Security Tools & Foundations</h3><p>Programming and developer tools used to build, test and document security-focused projects.</p><div class="chips"><span>Linux Fundamentals</span><span>Git & GitHub</span><span>GitHub Actions</span><span>Python</span></div></article>
     </div>
   </section>
 
-  <!-- PROJECTS -->
   <section class="section shell" id="projects">
-    <div class="section-heading">
-      <span class="eyebrow">03 / SELECTED WORK</span>
-      <h2>Projects built to <span class="accent">solve problems.</span></h2>
-      <p class="section-sub">Engineering, cybersecurity, AI and research-focused projects.</p>
-    </div>
-
+    <div class="section-heading"><span class="eyebrow">03 / SECURITY PROJECTS</span><h2>Practical work in <span class="accent">security.</span></h2><p class="section-sub">Selected projects related to threat detection and secure digital transactions.</p></div>
     <div class="project-grid">
-
       <article class="project-card project-featured">
-        <div class="project-top">
-          <span class="project-type">CYBERSECURITY · MACHINE LEARNING</span>
-          <span class="project-index">01</span>
-        </div>
+        <div class="project-top"><span class="project-type">NETWORK SECURITY · MACHINE LEARNING</span><span class="project-index">01</span></div>
         <h3>DDoS Attack Detection — SAI Algorithm</h3>
-        <p>
-          Machine-learning-based DDoS detection experiments using the
-          APA-DDoS dataset. Evaluated multiple classifiers and a voting
-          ensemble to study detection performance.
-        </p>
-        <div class="project-result">
-          <strong>99.82%</strong>
-          <span>Reported accuracy for the SAI Algorithm experiment</span>
-        </div>
-        <div class="chips">
-          <span>Python</span><span>Scikit-learn</span>
-          <span>Random Forest</span><span>SVM</span>
-          <span>KNN</span><span>MLP</span>
-        </div>
-        <a class="project-link" href="https://github.com/pallasivasai" target="_blank" rel="noopener noreferrer">Explore related work ↗</a>
+        <p>Machine-learning-based DDoS detection experiments using the APA-DDoS dataset. Multiple classifiers and a voting ensemble were evaluated to study detection performance.</p>
+        <div class="project-result"><strong>99.82%</strong><span>Reported accuracy for the SAI Algorithm experiment</span></div>
+        <div class="chips"><span>Python</span><span>Scikit-learn</span><span>Random Forest</span><span>SVM</span><span>KNN</span><span>MLP</span></div>
+        <a class="project-link" href="https://github.com/pallasivasai" target="_blank" rel="noopener noreferrer">Explore related work</a>
       </article>
-
       <article class="project-card">
-        <div class="project-top">
-          <span class="project-type">SECURE SYSTEMS · RESEARCH</span>
-          <span class="project-index">02</span>
-        </div>
+        <div class="project-top"><span class="project-type">DIGITAL BANKING · APPLICATION SECURITY</span><span class="project-index">02</span></div>
         <h3>SAI Bank — Wrong Payment Recovery</h3>
-        <p>
-          A banking prototype exploring time-bound wrong-payment
-          recovery, transaction controls, audit trails and recovery
-          workflows.
-        </p>
-        <div class="chips">
-          <span>SQL</span><span>MySQL</span>
-          <span>Transactions</span><span>Security Design</span>
-        </div>
-        <a class="project-link" href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        <p>A banking prototype exploring time-bound wrong-payment recovery, transaction controls, audit trails and recovery workflows.</p>
+        <div class="chips"><span>SQL</span><span>MySQL</span><span>Transaction Controls</span><span>Security Design</span></div>
+        <a class="project-link" href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">View repository</a>
       </article>
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="project-type">ACCESSIBILITY · VOICE AI</span>
-          <span class="project-index">03</span>
-        </div>
-        <h3>SAI VoiceOS</h3>
-        <p>
-          A voice-first assistant concept designed to make computer
-          interaction more accessible, with Telugu and English
-          interaction goals.
-        </p>
-        <div class="chips">
-          <span>Python</span><span>Voice UX</span>
-          <span>Accessibility</span>
-        </div>
-        <a class="project-link" href="https://github.com/pallasivasai/SAI_VoiceOS_APP" target="_blank" rel="noopener noreferrer">View repository ↗</a>
-      </article>
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="project-type">COMPUTER VISION · FILE TRANSFER</span>
-          <span class="project-index">04</span>
-        </div>
-        <h3>SAI AirGesture</h3>
-        <p>
-          A touchless file-transfer project concept using webcam hand
-          gestures and local network communication.
-        </p>
-        <div class="chips">
-          <span>OpenCV</span><span>MediaPipe</span>
-          <span>Python</span><span>Wi-Fi / LAN</span>
-        </div>
-        <span class="project-status">PROJECT CONCEPT / IN DEVELOPMENT</span>
-      </article>
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="project-type">AI · RECRUITMENT TECHNOLOGY</span>
-          <span class="project-index">05</span>
-        </div>
-        <h3>SAI AI Recruiter</h3>
-        <p>
-          A multi-company recruitment platform concept exploring
-          AI-assisted hiring workflows and organization-level separation.
-        </p>
-        <div class="chips">
-          <span>Python</span><span>Streamlit</span>
-          <span>Supabase</span><span>SaaS</span>
-        </div>
-        <a class="project-link" href="https://github.com/pallasivasai/sai-ai-recruiter" target="_blank" rel="noopener noreferrer">View repository ↗</a>
-      </article>
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="project-type">OPEN SOURCE · WEB</span>
-          <span class="project-index">06</span>
-        </div>
-        <h3>Developer & Open-source Work</h3>
-        <p>
-          Web applications, APIs, automation experiments and community
-          contributions across public repositories.
-        </p>
-        <div class="chips">
-          <span>HTML / CSS</span><span>JavaScript</span>
-          <span>GitHub</span><span>APIs</span>
-        </div>
-        <a class="project-link" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
-      </article>
-
     </div>
   </section>
 
-  <!-- RESEARCH -->
   <section class="section shell" id="research">
-    <div class="section-heading">
-      <span class="eyebrow">04 / RESEARCH</span>
-      <h2>Thinking beyond the <span class="accent">prototype.</span></h2>
-    </div>
-
+    <div class="section-heading"><span class="eyebrow">04 / SECURITY RESEARCH</span><h2>Designing safer <span class="accent">transactions.</span></h2></div>
     <div class="research-card">
       <div class="research-label">RESEARCH FRAMEWORK · DIGITAL BANKING SECURITY</div>
-      <h3>
-        24-Hour Time-Bound Wrong Payment Recovery Framework
-        for Secure Digital Banking Transactions
-      </h3>
-      <p>
-        Exploring a structured recovery window for mistaken digital
-        transfers, including recovery paths, outgoing transaction
-        restrictions, future-credit recovery, verification, database
-        controls, concurrency and audit logging.
-      </p>
-      <div class="research-tags">
-        <span>Transaction Security</span>
-        <span>Database Controls</span>
-        <span>Threat Modeling</span>
-        <span>Auditability</span>
-      </div>
-      <a href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">Prototype repository ↗</a>
+      <h3>24-Hour Time-Bound Wrong Payment Recovery Framework for Secure Digital Banking Transactions</h3>
+      <p>Exploring a structured recovery window for mistaken digital transfers, including recovery paths, outgoing transaction restrictions, future-credit recovery, verification, database controls, concurrency and audit logging.</p>
+      <div class="research-tags"><span>Transaction Security</span><span>Database Controls</span><span>Threat Modeling</span><span>Auditability</span></div>
+      <a href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">View prototype repository</a>
     </div>
   </section>
 
-  <!-- CERTIFICATIONS -->
   <section class="section shell" id="credentials">
-    <div class="section-heading">
-      <span class="eyebrow">05 / CREDENTIALS & COMMUNITY</span>
-      <h2>Learning, contributing, <span class="accent">growing.</span></h2>
-    </div>
-
+    <div class="section-heading"><span class="eyebrow">05 / CREDENTIALS</span><h2>Learning and <span class="accent">development.</span></h2></div>
     <div class="credentials-grid">
-      <div class="credential">
-        <span class="credential-mark">OCI</span>
-        <div>
-          <h3>Oracle Cloud Infrastructure</h3>
-          <p>2023 Foundations Associate</p>
-        </div>
-      </div>
-
-      <div class="credential">
-        <span class="credential-mark">SOAR</span>
-        <div>
-          <h3>Splunk SOAR</h3>
-          <p>Security automation credential</p>
-        </div>
-      </div>
-
-      <div class="credential">
-        <span class="credential-mark">API</span>
-        <div>
-          <h3>Postman</h3>
-          <p>API Fundamentals Student Expert · 28/28</p>
-        </div>
-      </div>
-
-      <div class="credential">
-        <span class="credential-mark">OSS</span>
-        <div>
-          <h3>GirlScript Summer of Code 2024</h3>
-          <p>Open-source contributor · Rank 80</p>
-        </div>
-      </div>
+      <div class="credential"><span class="credential-mark">OCI</span><div><h3>Oracle Cloud Infrastructure</h3><p>2023 Foundations Associate</p></div></div>
+      <div class="credential"><span class="credential-mark">SOAR</span><div><h3>Splunk SOAR</h3><p>Security automation credential</p></div></div>
+      <div class="credential"><span class="credential-mark">API</span><div><h3>Postman</h3><p>API Fundamentals Student Expert · 28/28</p></div></div>
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section class="section shell contact-section" id="contact">
     <span class="eyebrow">06 / CONTACT</span>
-    <h2>Have a challenge<br><span class="accent">worth solving?</span></h2>
-    <p>
-      I'm interested in cybersecurity, software development,
-      security research and meaningful engineering opportunities.
-    </p>
-
+    <h2>Let's make systems<br><span class="accent">more secure.</span></h2>
+    <p>Open to cybersecurity, security operations, research and meaningful engineering opportunities.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="mailto:imsivasai01@gmail.com">Email me ↗</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/pallasivasai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <a class="btn btn-ghost" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </div>
   </section>
-
 </main>
-
-<footer class="site-footer">
-  <span>© <span id="year"></span> Palla Siva Sai</span>
-  <span>Built with purpose · Secured by curiosity</span>
-  <a href="#home">Back to top ↑</a>
-</footer>
-
-<script src="script.js"></script>
+<footer class="site-footer"><span>© <span id="year"></span> Palla Siva Sai</span><span>Cybersecurity · Research · Continuous Learning</span><a href="#home">Back to top ↑</a></footer>
+<script src="script.js" defer></script>
 </body>
 </html>
