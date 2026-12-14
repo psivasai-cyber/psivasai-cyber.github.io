@@ -999,3 +999,88 @@ a:focus-visible, button:focus-visible {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* CYBER POINTER TRACKING — lightweight, mouse-only effects */
+@media (hover: hover) and (pointer: fine) {
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    pointer-events: none;
+    opacity: var(--pointer-active, 0);
+    background: radial-gradient(300px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+      rgba(50, 255, 218, .075), transparent 72%);
+    transition: opacity .2s ease;
+  }
+
+  .expertise-card,
+  .project-card,
+  .research-card,
+  .credential {
+    --spot-x: 50%;
+    --spot-y: 50%;
+  }
+
+  .expertise-card::after,
+  .project-card::after,
+  .research-card::after,
+  .credential::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(260px circle at var(--spot-x) var(--spot-y),
+      rgba(70, 255, 220, .13), transparent 72%);
+    transition: opacity .22s ease;
+  }
+
+  .expertise-card:hover::after,
+  .project-card:hover::after,
+  .research-card:hover::after,
+  .credential:hover::after {
+    opacity: 1;
+  }
+
+  .expertise-card > *,
+  .project-card > *,
+  .research-card > *,
+  .credential > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-visual {
+    --scan-x: 50%;
+    --scan-y: 50%;
+  }
+
+  .hero-visual::after {
+    content: "";
+    position: absolute;
+    inset: 8%;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(180px circle at var(--scan-x) var(--scan-y),
+      rgba(85, 230, 208, .12), transparent 72%);
+    transition: opacity .2s ease;
+  }
+
+  .hero-visual:hover::after { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after,
+  .expertise-card::after,
+  .project-card::after,
+  .research-card::after,
+  .credential::after,
+  .hero-visual::after {
+    transition: none !important;
+  }
+}
