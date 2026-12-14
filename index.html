@@ -1,177 +1,455 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Palla Siva Sai — Database Developer Portfolio. SQL, MySQL, SQLite, database design, triggers and data-driven applications." />
-  <title>Palla Siva Sai | Database Developer Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d14">
+  <meta name="description" content="Palla Siva Sai | Cybersecurity, Security Research, AI and Software Development Portfolio">
+  <meta name="keywords" content="Cybersecurity, Security Research, Python, Machine Learning, DDoS Detection, Software Developer">
+  <meta name="author" content="Palla Siva Sai">
+  <title>Palla Siva Sai | Cybersecurity Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="grid-bg"></div>
-  <header class="nav">
-    <a class="brand" href="#home"><span>PS</span> Palla Siva Sai</a>
-    <nav>
-      <a href="#about">About</a><a href="#skills">DB Skills</a><a href="#projects">Projects</a><a href="#sql">SQL Lab</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-btn" href="https://github.com/Palla-siva-sai" target="_blank">GitHub ↗</a>
-  </header>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
 
-  <main id="home">
-    <section class="hero section">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> DATABASE-FOCUSED PORTFOLIO</div>
-        <h1>Designing data systems that <em>work.</em></h1>
-        <p class="lead">I'm <strong>Palla Siva Sai</strong>, an aspiring software developer focused on SQL, relational database design, MySQL, SQLite, triggers, authentication and data-driven applications.</p>
-        <div class="actions">
-          <a class="primary" href="#projects">Explore database projects <span>↓</span></a>
-          <a class="secondary" href="https://github.com/Palla-siva-sai" target="_blank">View source on GitHub ↗</a>
+<header class="site-header">
+  <a class="brand" href="#home">
+    <span class="brand-mark">PS</span>
+    <span>PALLA SIVA SAI</span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#credentials">Credentials</a>
+  </nav>
+
+  <a class="header-cta" href="#contact">Let's connect ↗</a>
+</header>
+
+<main id="home">
+
+  <!-- HERO -->
+  <section class="hero shell">
+    <div class="hero-copy">
+      <div class="availability">
+        <span class="status-dot"></span>
+        CYBERSECURITY · SOFTWARE · RESEARCH
+      </div>
+
+      <p class="hero-kicker">HELLO, WORLD. I'M</p>
+
+      <h1>Palla Siva<br><span class="accent">Sai.</span></h1>
+
+      <h2 class="hero-role">
+        Cybersecurity Enthusiast
+        <span class="slash">/</span>
+        Software Developer
+      </h2>
+
+      <p class="hero-intro">
+        I build practical technology, explore security challenges,
+        and turn ideas into working systems. My interests span
+        cybersecurity, machine learning, secure application design,
+        and open-source engineering.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">Explore my work ↘</a>
+        <a class="btn btn-ghost" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+
+      <div class="hero-meta">
+        <span>INDIA</span><i></i>
+        <span>MCA · KL UNIVERSITY</span><i></i>
+        <span>OPEN TO OPPORTUNITIES</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit orbit-a"></div>
+      <div class="orbit orbit-b"></div>
+
+      <div class="core-shield">
+        <svg viewBox="0 0 120 140" aria-label="Security shield">
+          <path d="M60 7 105 24v38c0 32-19 55-45 69C34 117 15 94 15 62V24L60 7Z"
+            fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="m39 68 14 14 29-32"
+            fill="none" stroke="currentColor" stroke-width="4"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <div class="terminal-card">
+        <div class="terminal-bar">
+          <span></span><span></span><span></span>
+          <b>security-session.log</b>
         </div>
-        <div class="terminal-mini"><span class="green">siva@db-lab</span><span>:</span><span class="blue">~/portfolio</span><span>$</span> SELECT * FROM <b>projects</b> WHERE domain = 'database';<span class="cursor"></span></div>
-      </div>
-      <div class="db-card">
-        <div class="db-top"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="db-title">database_architecture.sql</span></div>
-        <pre><code><span class="kw">CREATE TABLE</span> users (
-  id <span class="type">INT</span> <span class="kw">PRIMARY KEY</span>,
-  name <span class="type">VARCHAR</span>(100),
-  email <span class="type">VARCHAR</span>(150) <span class="kw">UNIQUE</span>,
-  created_at <span class="type">TIMESTAMP</span>
-);
 
-<span class="kw">CREATE INDEX</span> idx_email
-<span class="kw">ON</span> users(email);
+        <div class="terminal-content">
+          <p><i>$</i> whoami</p>
+          <strong>palla_siva_sai</strong>
 
-<span class="comment">-- reliable data starts with a
--- well-designed schema</span></code></pre>
-        <div class="db-status"><span>●</span> MySQL / SQLite / SQL Ready</div>
-      </div>
-    </section>
+          <p><i>$</i> focus --areas</p>
+          <strong class="terminal-green">cybersecurity, ai-ml, software</strong>
 
-    <section id="about" class="section compact">
-      <div class="section-label">01 / ABOUT</div>
-      <div class="two-col">
-        <div><h2>From schema to <span>working software.</span></h2></div>
-        <div><p>I build applications where the database is more than storage — it is part of the product logic. My portfolio includes banking transaction workflows, CRUD learning systems, authentication, voting and HR analytics.</p><p class="muted">MCA · KL University · 9.45 CGPA</p></div>
-      </div>
-    </section>
+          <p><i>$</i> status --learning</p>
+          <strong>Always building. Always learning.</strong>
 
-    <section id="skills" class="section">
-      <div class="section-label">02 / DATABASE TOOLKIT</div>
-      <div class="skill-grid">
-        <article class="skill"><div class="icon">SQL</div><h3>SQL & Relational Design</h3><p>Queries, CRUD operations, relationships, constraints, schema design and data workflows.</p><div class="tags"><span>SQL</span><span>DBMS</span><span>Schema Design</span></div></article>
-        <article class="skill"><div class="icon">MY</div><h3>MySQL</h3><p>Production-style relational projects covering authentication, banking and voting workflows.</p><div class="tags"><span>MySQL</span><span>PHP</span><span>Transactions</span></div></article>
-        <article class="skill"><div class="icon">TR</div><h3>Triggers & Automation</h3><p>Time-based database logic for transaction monitoring and automatic business workflows.</p><div class="tags"><span>SQL Triggers</span><span>Rollback</span><span>Automation</span></div></article>
-        <article class="skill"><div class="icon">SQ</div><h3>SQLite & Analytics</h3><p>Database-driven HR management, performance, attendance, leave and reporting systems.</p><div class="tags"><span>SQLite</span><span>Python</span><span>Pandas</span></div></article>
-        <article class="skill"><div class="icon">API</div><h3>Application Integration</h3><p>Connecting frontend forms and backend application logic to persistent database workflows.</p><div class="tags"><span>React</span><span>PHP</span><span>Python</span></div></article>
-        <article class="skill"><div class="icon">SEC</div><h3>Data & Authentication</h3><p>User accounts, sessions, secure workflows and database-backed access control.</p><div class="tags"><span>Sessions</span><span>Auth</span><span>Data Security</span></div></article>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-label">03 / DATABASE PROJECTS</div>
-      <div class="project-heading"><h2>Projects built around <span>data.</span></h2><p>Only database and data-centric work from my GitHub profile is featured here.</p></div>
-      <div class="projects">
-        <article class="project featured">
-          <div class="project-number">01</div><div class="project-body">
-            <div class="project-meta"><span>MYSQL · SQL TRIGGERS</span><a href="https://github.com/pallasivasai/saibank" target="_blank">Repository ↗</a></div>
-            <h3>SAIBANK</h3>
-            <p>Banking system featuring a time-bound payment reversal mechanism using SQL triggers for transaction monitoring and rollback.</p>
-            <div class="architecture"><span>React / TypeScript</span><b>→</b><span>Application Logic</span><b>→</b><strong>MySQL + Triggers</strong></div>
-            <div class="tags"><span>MySQL</span><span>SQL Triggers</span><span>Transactions</span><span>React</span><span>TypeScript</span></div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-number">02</div><div class="project-body">
-            <div class="project-meta"><span>SQL · REACT</span><a href="https://github.com/pallasivasai/sai-crudop" target="_blank">Repository ↗</a></div>
-            <h3>Sai CRUD Operations Lab</h3>
-            <p>Interactive Telugu learning lab showing how browser forms map to database records and the SQL query being executed.</p>
-            <div class="tags"><span>SQL</span><span>CRUD</span><span>React</span><span>TypeScript</span><span>Tailwind</span></div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-number">03</div><div class="project-body">
-            <div class="project-meta"><span>MYSQL · PHP</span><a href="https://github.com/pallasivasai/Signup-login-system-with-working-data-base" target="_blank">Repository ↗</a></div>
-            <h3>Authentication System</h3>
-            <p>Complete signup and login system with working MySQL integration, PHP backend logic and session management.</p>
-            <div class="tags"><span>MySQL</span><span>PHP</span><span>HTML</span><span>Sessions</span></div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-number">04</div><div class="project-body">
-            <div class="project-meta"><span>MYSQL · PHP</span><a href="https://github.com/pallasivasai/votesystem" target="_blank">Repository ↗</a></div>
-            <h3>Vote Management System</h3>
-            <p>Database-driven voting application built with PHP for managing elections and polls.</p>
-            <div class="tags"><span>MySQL</span><span>PHP</span><span>Database Design</span></div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-number">05</div><div class="project-body">
-            <div class="project-meta"><span>SQLITE · PYTHON</span><a href="https://github.com/pallasivasai/HR-Workforce-Employee-Performance-Management-System" target="_blank">Repository ↗</a></div>
-            <h3>HR Workforce Management</h3>
-            <p>Database-driven HR platform for employee management, performance, attendance, goals, leave, Employee 360 and reporting.</p>
-            <div class="architecture"><span>Streamlit</span><b>→</b><span>Python</span><b>→</b><strong>SQLite + SQL</strong></div>
-            <div class="tags"><span>SQLite</span><span>SQL</span><span>Python</span><span>Pandas</span><span>OpenPyXL</span><span>ReportLab</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="saibank-proof" class="section proof">
-      <div class="section-label">03A / SAIBANK — ACTUAL APPLICATION</div>
-      <div class="project-heading">
-        <h2>See the <span>real transaction flow.</span></h2>
-        <p>Actual SAIBANK screenshots: payment → completed transaction → wrong-payment reversal → amount restored.</p>
+          <p class="terminal-cursor"><i>$</i> <span></span></p>
+        </div>
       </div>
 
-      <div class="proof-grid">
-        <figure class="proof-card">
-          <div class="proof-image"><img src="Screenshots/44df3180-3cff-4799-81d1-59b4ef32fd94.png" alt="SAIBANK dashboard showing recent banking transactions" loading="lazy"></div>
-          <figcaption class="proof-caption"><span>01</span><div><b>Banking Dashboard</b><small>Recent transactions and account activity</small></div></figcaption>
-        </figure>
+      <div class="float-tag tag-top">[ SYSTEMS THINKING ]</div>
+      <div class="float-tag tag-bottom">[ BUILD · TEST · IMPROVE ]</div>
+    </div>
+  </section>
 
-        <figure class="proof-card">
-          <div class="proof-image"><img src="Screenshots/a7cec42a-ffb1-4523-84c8-19064d3929a2.png" alt="SAIBANK transaction history showing a completed course fees payment" loading="lazy"></div>
-          <figcaption class="proof-caption"><span>02</span><div><b>Transaction Created</b><small>Payment recorded as completed with reversal option</small></div></figcaption>
-        </figure>
+  <!-- HIGHLIGHTS -->
+  <section class="trust-strip shell">
+    <div><strong>200+</strong><span>Accepted open-source PRs*</span></div>
+    <div><strong>99.82%</strong><span>Reported SAI model accuracy*</span></div>
+    <div><strong>9.45</strong><span>MCA CGPA</span></div>
+    <div><strong>GSSOC'24</strong><span>Contributor · Rank 80</span></div>
+    <p class="micro-note">*Profile-reported achievements. Refer to project and contribution records for supporting evidence.</p>
+  </section>
 
-        <figure class="proof-card">
-          <div class="proof-image"><img src="Screenshots/d5eb00c3-1b51-4ca1-83d5-08a759358884.png" alt="SAIBANK transaction reversal showing amount restored" loading="lazy"></div>
-          <figcaption class="proof-caption"><span>03</span><div><b>Wrong Payment Reversed</b><small>Original debit reversed and amount restored</small></div></figcaption>
-        </figure>
+  <!-- ABOUT -->
+  <section class="section shell" id="about">
+    <div class="section-heading">
+      <span class="eyebrow">01 / ABOUT</span>
+      <h2>Curiosity with a <span class="accent">security mindset.</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-lead">
+        <p>
+          I'm an MCA graduate from KL University with a strong interest
+          in cybersecurity and software engineering. I enjoy understanding
+          how systems work, identifying weaknesses, and designing
+          thoughtful solutions.
+        </p>
+
+        <p>
+          My work combines hands-on development with research-driven
+          exploration — from machine-learning-based DDoS detection to
+          secure banking transaction workflows and accessibility-focused
+          applications.
+        </p>
       </div>
 
-      <div class="proof-note"><span>DATABASE LOGIC</span> The workflow connects the user action to persistent transaction records and SQL-trigger-based reversal logic.</div>
-    </section>
-
-    <section id="sql" class="section sql-section">
-      <div class="section-label">04 / SQL LAB</div>
-      <div class="project-heading"><h2>Code that shows the <span>database thinking.</span></h2><p>Examples inspired by the database concepts demonstrated across the projects.</p></div>
-      <div class="code-tabs">
-        <button class="tab active" data-tab="query">Query</button><button class="tab" data-tab="trigger">Trigger</button><button class="tab" data-tab="join">Join</button>
+      <div class="about-facts">
+        <div>
+          <span>EDUCATION</span>
+          <strong>Master of Computer Applications</strong>
+          <small>KL University · CGPA 9.45</small>
+        </div>
+        <div>
+          <span>INTERESTS</span>
+          <strong>Cybersecurity · AI/ML · Backend Systems</strong>
+          <small>Practical projects and continuous learning</small>
+        </div>
+        <div>
+          <span>COMMUNITY</span>
+          <strong>Open-source contributor</strong>
+          <small>GirlScript Summer of Code 2024</small>
+        </div>
       </div>
-      <div class="code-window">
-        <div class="code-head"><span>database.sql</span><button id="copyBtn">Copy code</button></div>
-        <pre id="codeBlock"></pre>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section shell" id="expertise">
+    <div class="section-heading">
+      <span class="eyebrow">02 / EXPERTISE</span>
+      <h2>Tools, concepts & <span class="accent">areas of focus.</span></h2>
+      <p class="section-sub">
+        A practical toolkit developed through projects, learning,
+        internships and independent exploration.
+      </p>
+    </div>
+
+    <div class="expertise-grid">
+      <article class="expertise-card">
+        <div class="card-icon">01</div>
+        <h3>Security & Monitoring</h3>
+        <p>Security monitoring concepts, event analysis, governance and security operations workflows.</p>
+        <div class="chips">
+          <span>Splunk SOAR</span>
+          <span>Security Monitoring</span>
+          <span>Governance</span>
+          <span>Ethical Hacking</span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <div class="card-icon">02</div>
+        <h3>Programming & Backend</h3>
+        <p>Web applications, APIs, backend logic and database-backed systems.</p>
+        <div class="chips">
+          <span>Python</span><span>Java</span>
+          <span>JavaScript</span><span>Node.js</span>
+          <span>PHP</span><span>SQL</span>
+          <span>Go</span><span>C++</span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <div class="card-icon">03</div>
+        <h3>AI & Machine Learning</h3>
+        <p>Classification models, data processing and applied machine learning experiments.</p>
+        <div class="chips">
+          <span>Scikit-learn</span>
+          <span>Pandas</span>
+          <span>TensorFlow</span>
+          <span>NumPy</span>
+          <span>Keras</span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <div class="card-icon">04</div>
+        <h3>Cloud & Developer Tools</h3>
+        <p>Cloud fundamentals, API testing, version control and automation workflows.</p>
+        <div class="chips">
+          <span>OCI</span><span>GCP</span>
+          <span>Postman</span><span>GitHub</span>
+          <span>GitHub Actions</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section shell" id="projects">
+    <div class="section-heading">
+      <span class="eyebrow">03 / SELECTED WORK</span>
+      <h2>Projects built to <span class="accent">solve problems.</span></h2>
+      <p class="section-sub">Engineering, cybersecurity, AI and research-focused projects.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card project-featured">
+        <div class="project-top">
+          <span class="project-type">CYBERSECURITY · MACHINE LEARNING</span>
+          <span class="project-index">01</span>
+        </div>
+        <h3>DDoS Attack Detection — SAI Algorithm</h3>
+        <p>
+          Machine-learning-based DDoS detection experiments using the
+          APA-DDoS dataset. Evaluated multiple classifiers and a voting
+          ensemble to study detection performance.
+        </p>
+        <div class="project-result">
+          <strong>99.82%</strong>
+          <span>Reported accuracy for the SAI Algorithm experiment</span>
+        </div>
+        <div class="chips">
+          <span>Python</span><span>Scikit-learn</span>
+          <span>Random Forest</span><span>SVM</span>
+          <span>KNN</span><span>MLP</span>
+        </div>
+        <a class="project-link" href="https://github.com/pallasivasai" target="_blank" rel="noopener noreferrer">Explore related work ↗</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-type">SECURE SYSTEMS · RESEARCH</span>
+          <span class="project-index">02</span>
+        </div>
+        <h3>SAI Bank — Wrong Payment Recovery</h3>
+        <p>
+          A banking prototype exploring time-bound wrong-payment
+          recovery, transaction controls, audit trails and recovery
+          workflows.
+        </p>
+        <div class="chips">
+          <span>SQL</span><span>MySQL</span>
+          <span>Transactions</span><span>Security Design</span>
+        </div>
+        <a class="project-link" href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-type">ACCESSIBILITY · VOICE AI</span>
+          <span class="project-index">03</span>
+        </div>
+        <h3>SAI VoiceOS</h3>
+        <p>
+          A voice-first assistant concept designed to make computer
+          interaction more accessible, with Telugu and English
+          interaction goals.
+        </p>
+        <div class="chips">
+          <span>Python</span><span>Voice UX</span>
+          <span>Accessibility</span>
+        </div>
+        <a class="project-link" href="https://github.com/pallasivasai/SAI_VoiceOS_APP" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-type">COMPUTER VISION · FILE TRANSFER</span>
+          <span class="project-index">04</span>
+        </div>
+        <h3>SAI AirGesture</h3>
+        <p>
+          A touchless file-transfer project concept using webcam hand
+          gestures and local network communication.
+        </p>
+        <div class="chips">
+          <span>OpenCV</span><span>MediaPipe</span>
+          <span>Python</span><span>Wi-Fi / LAN</span>
+        </div>
+        <span class="project-status">PROJECT CONCEPT / IN DEVELOPMENT</span>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-type">AI · RECRUITMENT TECHNOLOGY</span>
+          <span class="project-index">05</span>
+        </div>
+        <h3>SAI AI Recruiter</h3>
+        <p>
+          A multi-company recruitment platform concept exploring
+          AI-assisted hiring workflows and organization-level separation.
+        </p>
+        <div class="chips">
+          <span>Python</span><span>Streamlit</span>
+          <span>Supabase</span><span>SaaS</span>
+        </div>
+        <a class="project-link" href="https://github.com/pallasivasai/sai-ai-recruiter" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-type">OPEN SOURCE · WEB</span>
+          <span class="project-index">06</span>
+        </div>
+        <h3>Developer & Open-source Work</h3>
+        <p>
+          Web applications, APIs, automation experiments and community
+          contributions across public repositories.
+        </p>
+        <div class="chips">
+          <span>HTML / CSS</span><span>JavaScript</span>
+          <span>GitHub</span><span>APIs</span>
+        </div>
+        <a class="project-link" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="section shell" id="research">
+    <div class="section-heading">
+      <span class="eyebrow">04 / RESEARCH</span>
+      <h2>Thinking beyond the <span class="accent">prototype.</span></h2>
+    </div>
+
+    <div class="research-card">
+      <div class="research-label">RESEARCH FRAMEWORK · DIGITAL BANKING SECURITY</div>
+      <h3>
+        24-Hour Time-Bound Wrong Payment Recovery Framework
+        for Secure Digital Banking Transactions
+      </h3>
+      <p>
+        Exploring a structured recovery window for mistaken digital
+        transfers, including recovery paths, outgoing transaction
+        restrictions, future-credit recovery, verification, database
+        controls, concurrency and audit logging.
+      </p>
+      <div class="research-tags">
+        <span>Transaction Security</span>
+        <span>Database Controls</span>
+        <span>Threat Modeling</span>
+        <span>Auditability</span>
       </div>
-    </section>
+      <a href="https://github.com/pallasivasai/Sai_Bank_App" target="_blank" rel="noopener noreferrer">Prototype repository ↗</a>
+    </div>
+  </section>
 
-    <section class="section workflow">
-      <div class="section-label">05 / HOW I THINK ABOUT DATA</div>
-      <div class="flow"><div><b>01</b><h3>Model</h3><p>Define entities, relationships, keys and constraints.</p></div><i>→</i><div><b>02</b><h3>Store</h3><p>Choose the right relational database and structure.</p></div><i>→</i><div><b>03</b><h3>Query</h3><p>Write clear, reliable SQL for application workflows.</p></div><i>→</i><div><b>04</b><h3>Automate</h3><p>Use triggers and business rules where they belong.</p></div></div>
-    </section>
+  <!-- CERTIFICATIONS -->
+  <section class="section shell" id="credentials">
+    <div class="section-heading">
+      <span class="eyebrow">05 / CREDENTIALS & COMMUNITY</span>
+      <h2>Learning, contributing, <span class="accent">growing.</span></h2>
+    </div>
 
-    <section id="contact" class="section contact">
-      <div class="section-label">06 / CONTACT</div>
-      <h2>Let's build something <span>data-driven.</span></h2>
-      <p>Interested in database development, SQL, backend systems or data-focused applications?</p>
-      <div class="actions"><a class="primary" href="mailto:imsivasai01@gmail.com">Email me ↗</a><a class="secondary" href="https://www.linkedin.com/in/pallasivasai/" target="_blank">LinkedIn ↗</a><a class="secondary" href="https://github.com/Palla-siva-sai" target="_blank">GitHub ↗</a></div>
-    </section>
-  </main>
+    <div class="credentials-grid">
+      <div class="credential">
+        <span class="credential-mark">OCI</span>
+        <div>
+          <h3>Oracle Cloud Infrastructure</h3>
+          <p>2023 Foundations Associate</p>
+        </div>
+      </div>
 
-  <footer><span>© 2026 Palla Siva Sai</span><span>SQL · MySQL · SQLite · Database Design</span></footer>
-  <script src="script.js"></script>
+      <div class="credential">
+        <span class="credential-mark">SOAR</span>
+        <div>
+          <h3>Splunk SOAR</h3>
+          <p>Security automation credential</p>
+        </div>
+      </div>
+
+      <div class="credential">
+        <span class="credential-mark">API</span>
+        <div>
+          <h3>Postman</h3>
+          <p>API Fundamentals Student Expert · 28/28</p>
+        </div>
+      </div>
+
+      <div class="credential">
+        <span class="credential-mark">OSS</span>
+        <div>
+          <h3>GirlScript Summer of Code 2024</h3>
+          <p>Open-source contributor · Rank 80</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section shell contact-section" id="contact">
+    <span class="eyebrow">06 / CONTACT</span>
+    <h2>Have a challenge<br><span class="accent">worth solving?</span></h2>
+    <p>
+      I'm interested in cybersecurity, software development,
+      security research and meaningful engineering opportunities.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:imsivasai01@gmail.com">Email me ↗</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/pallasivasai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/psivasai-cyber" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Palla Siva Sai</span>
+  <span>Built with purpose · Secured by curiosity</span>
+  <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
